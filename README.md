@@ -20,57 +20,41 @@
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`Euler-Kernel`](
-) | Python / ASM | Главный оркестратор, 168-байтная ячейка и фазовый автомат |
-| [`FractalKlein`](
-) | x86-64 ASM | Фрактальное key-value хранилище на 3D-решётке Клейна $5\times5\times5$ |
-| [`OctoVec`](
-) | AVX2 ASM | Векторный поисковый движок на октонионах плоскости Фано |
-| [`Mechanics`](
-) | Assembly | Низкоуровневые механические и гидродинамические примитивы |
-| [`juvenile-sense`](
-) | AVX2 ASM | Высокоскоростная пакетная обработка (период 504) и логирование |
+| [`Euler-Kernel`](https://github.com/ma555ter/Euler-Kernel) | Python / ASM | Главный оркестратор, 168-байтная ячейка и фазовый автомат |
+| [`FractalKlein`](https://github.com/ma555ter/FractalKlein) | x86-64 ASM | Фрактальное key-value хранилище на 3D-решётке Клейна $5\times5\times5$ |
+| [`OctoVec`](https://github.com/ma555ter/OctoVec) | AVX2 ASM | Векторный поисковый движок на октонионах плоскости Фано |
+| [`Mechanics`](https://github.com/ma555ter/Mechanics) | Assembly | Низкоуровневые механические и гидродинамические примитивы |
+| [`juvenile-sense`](https://github.com/ma555ter/juvenile-sense) | AVX2 ASM | Высокоскоростная пакетная обработка (период 504) и логирование |
 
 ### 2. `verification/` — Формальные доказательства
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`Euler-Kernel-Lean4`](
-) | Lean 4 / FFI | Математические доказательства безопасности памяти и FFI-аудит |
+| [`Euler-Kernel-Lean4`](https://github.com/ma555ter/Euler-Kernel-Lean4) | Lean 4 / FFI | Математические доказательства безопасности памяти и FFI-аудит |
 
 ### 3. `gaudi/` — Связка «Симулятор + Веб-визуализатор»
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`gaudi/simulator`](
-) | Python | Солверы решётки вихрей Онзагера, трубки Ранка — Хилша и CAD-сопла |
-| [`gaudi/visualizer`](
-) | HTML / SVG | Интерактивный веб-визуализатор геометрии Да Винчи — Гауди |
+| [`gaudi/simulator`](https://github.com/ma555ter/Gaudi-Vortex-Thermodynamics) | Python | Солверы решётки вихрей Онзагера, трубки Ранка — Хилша и CAD-сопла |
+| [`gaudi/visualizer`](https://github.com/ma555ter/Da-Vinchi-Gaudi) | HTML / SVG | Интерактивный веб-визуализатор геометрии Да Винчи — Гауди |
 
 ### 4. `models/` — Полевые, квантовые и информационные модели
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`Quantum-Field`](
-) | Python | Моделирование квантовых полей в дискретной топологии |
-| [`Info-Field`](
-) | Python | Динамика информационных полей (*Staccato !¡ Legato*) |
-) | Python | Вихревая термодинамика и теплообмен (*см. также `gaudi/simulator`*) |
-| [`Homo-Sapiens`](
-) | Python | Модели когнитивной и фазовой симметрии (*in !i yan*) |
-| [`Information`](
-) | Python | Модели памяти и информационной скорости (*Memory !i Rapidity*) |
-| [`mc2-hv`](
-) | Python | Связь фундаментальных констант энергии и кванта действия |
+| [`Quantum-Field`](https://github.com/ma555ter/Quantum-Field) | Python | Моделирование квантовых полей в дискретной топологии |
+| [`Info-Field`](https://github.com/ma555ter/Info-Field) | Python | Динамика информационных полей (*Staccato !¡ Legato*) |
+| [`Homo-Sapiens`](https://github.com/ma555ter/Homo-Sapiens) | Python | Модели когнитивной и фазовой симметрии (*in !i yan*) |
+| [`Information`](https://github.com/ma555ter/Information) | Python | Модели памяти и информационной скорости (*Memory !i Rapidity*) |
+| [`mc2-hv`](https://github.com/ma555ter/mc2-hv) | Python | Связь фундаментальных констант энергии и кванта действия |
 
 ### 5. `apps/` — Интерактивные веб-порталы
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`Goryunov-Hawking-Universe`](
-) | HTML / JS | Музыка сфер и меандр Планка |
-| [`Information-i-Gravitation`](
-) | HTML / JS | Визуализация связи информации и гравитации |
+| [`Goryunov-Hawking-Universe`](https://github.com/ma555ter/Goryunov-Hawking-Universe) | HTML / JS | Музыка сфер и меандр Планка |
+| [`Information-i-Gravitation`](https://github.com/ma555ter/Information-i-Gravitation) | HTML / JS | Визуализация связи информации и гравитации |
 
 ---
 
@@ -78,7 +62,8 @@
 
 ### Клонирование всей экосистемы
 ```bash
-git clone --recurse-submodules 
+git clone --recurse-submodules https://github.com/ma555ter/Euler-Kernel-OS.git
+ 
 
 cd Euler-Kernel-OS
 ```
@@ -94,5 +79,5 @@ cd Euler-Kernel-OS
 ---
 
 ## Автор и публикации
-* **Сергей Логинов (Sergey Loginov)** — [[ORCID: 0009-0004-1837-2053](https://orcid.org/0009-0004-1837-2053)]() | [[Euler-Kernel.com](https://euler-kernel.com)]()
+* **Сергей Логинов (Sergey Loginov)** — [`[ORCID: 0009-0004-1837-2053`]()]() | [`[Euler-Kernel.com`]()]()
 * Лицензии модулей: **MIT** / **Apache-2.0** (см. `LICENSE` внутри соответствующих подмодулей).

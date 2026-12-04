@@ -41,41 +41,10 @@ jobs:
           cp -r apps/Goryunov-Hawking-Universe/* _site/universe/
           cp -r apps/Information-i-Gravitation/* _site/gravitation/
           rm -rf _site/**/.git
-
-          cat << 'HTML' > _site/index.html
-          <!DOCTYPE html>
-          <html lang="ru">
-          <head>
-            <meta charset="UTF-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
-            <title>Euler-Kernel-OS — Interactive Visualizers</title>
-            <style>
-              body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0d1117; color: #c9d1d9; max-width: 820px; margin: 48px auto; padding: 0 20px; line-height: 1.6; }
-              h1 { color: #58a6ff; border-bottom: 1px solid #30363d; padding-bottom: 12px; }
-              .card { background: #161b22; border: 1px solid #30363d; border-radius: 8px; padding: 20px; margin: 16px 0; transition: border-color 0.2s; }
-              .card:hover { border-color: #58a6ff; }
-              a { color: #58a6ff; text-decoration: none; font-size: 1.2em; font-weight: 600; }
-              p { margin: 8px 0 0; color: #8b949e; }
-            </style>
-          </head>
-          <body>
-            <h1>Euler-Kernel-OS (O!iS) — Веб-порталы</h1>
-            <p>The Goryunov–Hawking Universe (Euler-kernel v2.0) — интерактивные визуализации.</p>
-            <div class="card">
-              <a href="./gaudi/">1. Da Vinci — Gaudi Visualizer &amp; Vortex Thermodynamics</a>
-              <p>Геометрия поверхностей и актуальная диаграмма вихревой термодинамики (M504).</p>
-            </div>
-            <div class="card">
-              <a href="./universe/">2. Goryunov–Hawking Universe</a>
-              <p>Музыка сфер и меандр Планка.</p>
-            </div>
-            <div class="card">
-              <a href="./gravitation/">3. Information !¡ Gravitation</a>
-              <p>Интерактивная модель связи информации и гравитации.</p>
-            </div>
-          </body>
-          </html>
-          HTML
+          python3 -c '
+          html = """<!DOCTYPE html><html lang="ru"><head><meta charset="UTF-8"><title>Euler-Kernel-OS Visualizers</title><style>body{font-family:sans-serif;background:#0d1117;color:#c9d1d9;max-width:800px;margin:48px auto;padding:0 20px}.card{background:#161b22;border:1px solid #30363d;border-radius:8px;padding:20px;margin:16px 0}a{color:#58a6ff;text-decoration:none;font-size:1.2em;font-weight:bold}</style></head><body><h1>Euler-Kernel-OS (O!iS)</h1><div class="card"><a href="./gaudi/">1. Da Vinci — Gaudi Visualizer</a><p>Геометрия и вихревая термодинамика (M504)</p></div><div class="card"><a href="./universe/">2. Goryunov–Hawking Universe</a><p>Музыка сфер и меандр Планка</p></div><div class="card"><a href="./gravitation/">3. Information !¡ Gravitation</a><p>Информация и гравитация</p></div></body></html>"""
+          open("_site/index.html", "w").write(html)
+          '
 
       - name: Setup Pages
         uses: actions/configure-pages@v4

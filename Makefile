@@ -74,6 +74,9 @@ gaudi:
 	python3 $(GAUDI_SIM)/solver/onsager_vortex_lattice.py
 	python3 $(GAUDI_SIM)/solver/ranque_hilsch_m504.py
 	python3 $(GAUDI_SIM)/viz/generate_thermo_svg.py
+	@mkdir -p $(GAUDI_VIS)/viz
+	@mv -f viz/vortex_thermodynamics_m504.svg $(GAUDI_VIS)/viz/ 2>/dev/null || true
+	@rmdir viz 2>/dev/null || true
 	@echo "=== [GAUDI] Запуск веб-визуализатора на http://localhost:8080 ==="
 	@(sleep 1 && open http://localhost:8080 2>/dev/null || true) &
 	python3 -m http.server 8080 --directory $(GAUDI_VIS)

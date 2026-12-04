@@ -1,6 +1,9 @@
 # Euler-Kernel-OS (`O!iS`)
 
-[![Euler-Kernel-OS CI](https://github.com/ma555ter/Euler-Kernel-OS/actions/workflows/ci.yml/badge.svg)](https://github.com/ma555ter/Euler-Kernel-OS/actions/workflows/ci.yml)
+[![Euler-Kernel-OS CI](https://github.com/ma555ter/Euler-Kernel-OS/actions/workflows/ci.yml/badge.svg)](https://github.com/ma555ter/Euler-Kernel-OS/actions/workflows/ci.yml) [![Deploy Pages](https://github.com/ma555ter/Euler-Kernel-OS/actions/workflows/pages.yml/badge.svg)](https://github.com/ma555ter/Euler-Kernel-OS/actions/workflows/pages.yml)
+
+🌐 **Интерактивный веб-портал (Gaudi, Universe, Gravitation):** [https://ma555ter.github.io/Euler-Kernel-OS/](https://ma555ter.github.io/Euler-Kernel-OS/)
+
 
 
 > **The Goryunov–Hawking Universe (Euler-kernel v2.0)**  

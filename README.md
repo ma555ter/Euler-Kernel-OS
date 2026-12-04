@@ -79,5 +79,5 @@ cd Euler-Kernel-OS
 ---
 
 ## Автор и публикации
-* **Сергей Логинов (Sergey Loginov)** — [`[ORCID: 0009-0004-1837-2053`]()]() | [`[Euler-Kernel.com`]()]()
+* **Сергей Логинов (Sergey Loginov)** — [`[ORCID: 0009-0004-1837-2053](https://orcid.org/0009-0004-1837-2053)]() | [`[Euler-Kernel.com](https://euler-kernel.com)]()
 * Лицензии модулей: **MIT** / **Apache-2.0** (см. `LICENSE` внутри соответствующих подмодулей).

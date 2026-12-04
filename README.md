@@ -7,7 +7,7 @@
 
 ## Математический и вычислительный фундамент
 
-* **Фазовый осциллятор $\mathbb{Z}_{24} \times \mathbb{Z}_{21}$:** синхронизация процессов с фундаментальным периодом $\mathrm{LCM}(24, 21) = 168$ тактов и автоматом состояний $\mathbb{Z}_4$.
+* **Фазовый осциллятор `Z_24 x Z_21`:** синхронизация процессов с фундаментальным периодом $\mathrm{LCM}(24, 21) = 168$ тактов и автоматом состояний $\mathbb{Z}_4$.
 * **8-мерная алгебра октонионов $\mathbb{O}$:** векторные вычисления на чистом ассемблере `x86-64 AVX2` по семи ориентированным прямым плоскости Фано.
 * **Фрактальная БД на бутылке Клейна ($5 \times 5 \times 5$):** неориентируемая 3D-решётка с перекрутом Мёбиуса, 125-ричной адресацией (`k mod 125`) и динамической распаковкой кластеров.
 * **Формальная верификация:** строгие машинные доказательства инвариантов памяти и отсутствия коллизий на языке **Lean 4**.
@@ -20,42 +20,57 @@
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`Euler-Kernel`](https://github.com) | Python / ASM | Главный оркестратор, 168-байтная ячейка и фазовый автомат |
-| [`FractalKlein`](https://github.com) | x86-64 ASM | Фрактальное key-value хранилище на 3D-решётке Клейна $5\times5\times5$ |
-| [`OctoVec`](https://github.com) | AVX2 ASM | Векторный поисковый движок на октонионах плоскости Фано |
-| [`Mechanics`](https://github.com) | Assembly | Низкоуровневые механические и гидродинамические примитивы |
-| [`juvenile-sense`](https://github.com) | AVX2 ASM | Высокоскоростная пакетная обработка (период 504) и логирование |
+| [`Euler-Kernel`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Python / ASM | Главный оркестратор, 168-байтная ячейка и фазовый автомат |
+| [`FractalKlein`](https://https://https://github.com/Euler-Kernel-OS.git
+) | x86-64 ASM | Фрактальное key-value хранилище на 3D-решётке Клейна $5\times5\times5$ |
+| [`OctoVec`](https://https://https://github.com/Euler-Kernel-OS.git
+) | AVX2 ASM | Векторный поисковый движок на октонионах плоскости Фано |
+| [`Mechanics`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Assembly | Низкоуровневые механические и гидродинамические примитивы |
+| [`juvenile-sense`](https://https://https://github.com/Euler-Kernel-OS.git
+) | AVX2 ASM | Высокоскоростная пакетная обработка (период 504) и логирование |
 
 ### 2. `verification/` — Формальные доказательства
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`Euler-Kernel-Lean4`](https://github.com) | Lean 4 / FFI | Математические доказательства безопасности памяти и FFI-аудит |
+| [`Euler-Kernel-Lean4`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Lean 4 / FFI | Математические доказательства безопасности памяти и FFI-аудит |
 
 ### 3. `gaudi/` — Связка «Симулятор + Веб-визуализатор»
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`gaudi/simulator`](https://github.com) | Python | Солверы решётки вихрей Онзагера, трубки Ранка — Хилша и CAD-сопла |
-| [`gaudi/visualizer`](https://github.com) | HTML / SVG | Интерактивный веб-визуализатор геометрии Да Винчи — Гауди |
+| [`gaudi/simulator`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Python | Солверы решётки вихрей Онзагера, трубки Ранка — Хилша и CAD-сопла |
+| [`gaudi/visualizer`](https://https://https://github.com/Euler-Kernel-OS.git
+) | HTML / SVG | Интерактивный веб-визуализатор геометрии Да Винчи — Гауди |
 
 ### 4. `models/` — Полевые, квантовые и информационные модели
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`Quantum-Field`](https://github.com) | Python | Моделирование квантовых полей в дискретной топологии |
-| [`Info-Field`](https://github.com) | Python | Динамика информационных полей (*Staccato !¡ Legato*) |
-| [`Gaudi-Vortex-Thermodynamics`](https://github.com) | Python | Вихревая термодинамика и теплообмен (*см. также `gaudi/simulator`*) |
-| [`Homo-Sapiens`](https://github.com) | Python | Модели когнитивной и фазовой симметрии (*in !i yan*) |
-| [`Information`](https://github.com) | Python | Модели памяти и информационной скорости (*Memory !i Rapidity*) |
-| [`mc2-hv`](https://github.com) | Python | Связь фундаментальных констант энергии и кванта действия |
+| [`Quantum-Field`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Python | Моделирование квантовых полей в дискретной топологии |
+| [`Info-Field`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Python | Динамика информационных полей (*Staccato !¡ Legato*) |
+) | Python | Вихревая термодинамика и теплообмен (*см. также `gaudi/simulator`*) |
+| [`Homo-Sapiens`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Python | Модели когнитивной и фазовой симметрии (*in !i yan*) |
+| [`Information`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Python | Модели памяти и информационной скорости (*Memory !i Rapidity*) |
+| [`mc2-hv`](https://https://https://github.com/Euler-Kernel-OS.git
+) | Python | Связь фундаментальных констант энергии и кванта действия |
 
 ### 5. `apps/` — Интерактивные веб-порталы
 
 | Модуль | Стек | Назначение |
 | :--- | :--- | :--- |
-| [`Goryunov-Hawking-Universe`](https://github.com) | HTML / JS | Музыка сфер и меандр Планка |
-| [`Information-i-Gravitation`](https://github.com) | HTML / JS | Визуализация связи информации и гравитации |
+| [`Goryunov-Hawking-Universe`](https://https://https://github.com/Euler-Kernel-OS.git
+) | HTML / JS | Музыка сфер и меандр Планка |
+| [`Information-i-Gravitation`](https://https://https://github.com/Euler-Kernel-OS.git
+) | HTML / JS | Визуализация связи информации и гравитации |
 
 ---
 
@@ -63,7 +78,8 @@
 
 ### Клонирование всей экосистемы
 ```bash
-git clone --recurse-submodules https://github.com
+git clone --recurse-submodules https://https://github.com/Euler-Kernel-OS.git
+
 cd Euler-Kernel-OS
 ```
 

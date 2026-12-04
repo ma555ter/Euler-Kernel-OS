@@ -1,0 +1,52 @@
+name: Euler-Kernel-OS CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  core-and-gaudi:
+    name: Build Core (NASM) & Test Gaudi Simulator
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository with all 15 submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install NASM & Build Tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y nasm build-essential
+
+      - name: Build Core Assembly Modules
+        run: make build
+
+      - name: Verify Gaudi Thermodynamics Pipeline
+        run: |
+          python3 gaudi/simulator/solver/onsager_vortex_lattice.py
+          python3 gaudi/simulator/solver/ranque_hilsch_m504.py
+          python3 gaudi/simulator/viz/generate_thermo_svg.py
+          test -f viz/vortex_thermodynamics_m504.svg
+
+  lean4-verification:
+    name: Formal Verification (Lean 4)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository with submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install Elan (Lean 4)
+        run: |
+          curl https://githubusercontent.com -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Build & Verify Lean 4 Proofs
+        run: |
+          cd verification/Euler-Kernel-Lean4
+          lake build

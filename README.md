@@ -1,5 +1,8 @@
 # Euler-Kernel-OS (`O!iS`)
 
+[![Euler-Kernel-OS CI](https://github.com/ma555ter/Euler-Kernel-OS/actions/workflows/ci.yml/badge.svg)](https://github.com/ma555ter/Euler-Kernel-OS/actions/workflows/ci.yml)
+
+
 > **The Goryunov–Hawking Universe (Euler-kernel v2.0)**  
 > Модульная операционная среда, объединяющая неассоциативную алгебру октонионов, топологию бутылки Клейна, формальную верификацию на Lean 4 и физические симуляции.
 

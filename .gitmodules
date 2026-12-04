@@ -1,0 +1,45 @@
+[submodule "core/Euler-Kernel"]
+	path = core/Euler-Kernel
+	url = https://github.com/ma555ter/Euler-Kernel.git
+[submodule "core/FractalKlein"]
+	path = core/FractalKlein
+	url = https://github.com/ma555ter/FractalKlein.git
+[submodule "core/OctoVec"]
+	path = core/OctoVec
+	url = https://github.com/ma555ter/OctoVec.git
+[submodule "core/Mechanics"]
+	path = core/Mechanics
+	url = https://github.com/ma555ter/Mechanics.git
+[submodule "core/juvenile-sense"]
+	path = core/juvenile-sense
+	url = https://github.com/ma555ter/juvenile-sense.git
+[submodule "verification/Euler-Kernel-Lean4"]
+	path = verification/Euler-Kernel-Lean4
+	url = https://github.com/ma555ter/Euler-Kernel-Lean4.git
+[submodule "gaudi/simulator"]
+	path = gaudi/simulator
+	url = https://github.com/ma555ter/Gaudi-Vortex-Thermodynamics.git
+[submodule "gaudi/visualizer"]
+	path = gaudi/visualizer
+	url = https://github.com/ma555ter/Da-Vinchi-Gaudi.git
+[submodule "models/Quantum-Field"]
+	path = models/Quantum-Field
+	url = https://github.com/ma555ter/Quantum-Field.git
+[submodule "models/Info-Field"]
+	path = models/Info-Field
+	url = https://github.com/ma555ter/Info-Field.git
+[submodule "models/Homo-Sapiens"]
+	path = models/Homo-Sapiens
+	url = https://github.com/ma555ter/Homo-Sapiens.git
+[submodule "models/Information"]
+	path = models/Information
+	url = https://github.com/ma555ter/Information.git
+[submodule "models/mc2-hv"]
+	path = models/mc2-hv
+	url = https://github.com/ma555ter/mc2-hv.git
+[submodule "apps/Goryunov-Hawking-Universe"]
+	path = apps/Goryunov-Hawking-Universe
+	url = https://github.com/ma555ter/Goryunov-Hawking-Universe.git
+[submodule "apps/Information-i-Gravitation"]
+	path = apps/Information-i-Gravitation
+	url = https://github.com/ma555ter/Information-i-Gravitation.git

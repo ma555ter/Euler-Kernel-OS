@@ -40,12 +40,8 @@ jobs:
         with:
           submodules: recursive
 
-      - name: Install Elan (Lean 4)
-        run: |
-          curl -sSfL https://githubusercontent.com | sh -s -- -y --default-toolchain none
-          echo "$HOME/.elan/bin" >> $GITHUB_PATH
-
-      - name: Build & Verify Lean 4 Proofs
-        run: |
-          cd verification/Euler-Kernel-Lean4
-          lake build
+      - name: Setup Lean 4 & Build Proofs
+        uses: leanprover/lean-action@v1
+        with:
+          lean-version: verification/Euler-Kernel-Lean4/lean-toolchain
+          lake-package-directory: verification/Euler-Kernel-Lean4

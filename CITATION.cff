@@ -4,8 +4,8 @@ title: "Euler-Kernel-OS: Bare-Metal Runtime & M504 Deterministic Scheduler"
 version: 2.2.0
 doi: 10.5281/zenodo.25094134
 date-released: 2026-12-11
-url: "https://https://github.com"
-repository-code: "https://https://github.com"
+url: "https://euler-kernel.com"
+repository-code: "https://github.com/ma555ter/Euler-Kernel-OS"
 license: MIT
 authors:
   - alias: "ma555ter"

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use Euler-Kernel-OS in your research or systems architecture, please cite it using these metadata."
+title: "Euler-Kernel-OS: Bare-Metal Runtime & M504 Deterministic Scheduler"
+version: 2.2.0
+doi: 10.5281/zenodo.25094134
+date-released: 2026-12-11
+url: "https://https://github.com"
+repository-code: "https://github.com{repo}"
+license: MIT
+authors:
+  - alias: "ma555ter"
+    name: "Sergey Loginov"
+    orcid: "https://orcid.org/0009-0004-1837-2053"
+keywords:
+  - operating-system
+  - bare-metal
+  - deterministic-scheduler
+  - m504-macrocycle
+  - wheel-algebra
+  - x86-64-assembly
+  - euler-kernel
